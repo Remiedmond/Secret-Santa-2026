@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Press Start 2P", cursive;
+}
+
+body {
+  margin: 0;
+  background-color: #0f172a;
+  font-family: var(--font-pixel);
+  user-select: none;
+  -webkit-user-select: none;
+}
